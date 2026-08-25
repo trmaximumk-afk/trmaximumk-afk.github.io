@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trmaximumk-afk.github.io/prime-k-math/sitemap.xml
